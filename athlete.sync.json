@@ -1,0 +1,15 @@
+{
+  "slug": "GuYB",
+  "name": "古韵博",
+  "englishName": "GuYB",
+  "wcaId": "2023GUYU03",
+  "ccsId": "8700000000000003331",
+  "ccaId": "32302",
+  "oneId": "7916",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
